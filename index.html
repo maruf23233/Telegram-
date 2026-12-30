@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Telegram Premium Giveaway</title>
+<meta name="description" content="Independent Telegram Premium giveaway information page.">
+<style>
+:root{color-scheme:dark;--bg:#071321;--panel:#102238;--blue:#2aabee;--muted:#a8bbce;--line:#24415d}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:radial-gradient(circle at 50% -10%,#17456a 0,#071321 48%);color:#f5f9ff;min-height:100vh}
+.wrap{width:min(720px,92%);margin:0 auto;padding:28px 0 48px}.top{display:flex;align-items:center;gap:12px;margin-bottom:26px}.logo{width:44px;height:44px;border-radius:14px;background:var(--blue);display:grid;place-items:center;font-size:24px;font-weight:800}.brand{font-weight:750;font-size:17px}.tag{color:var(--muted);font-size:12px}
+.hero{text-align:center;padding:22px 10px 26px}.pill{display:inline-block;border:1px solid #36749a;color:#9bdcff;background:#12324b;padding:7px 12px;border-radius:99px;font-size:12px;font-weight:700;letter-spacing:.04em}.hero h1{font-size:clamp(32px,7vw,48px);line-height:1.08;margin:17px 0 12px}.hero h1 span{color:#5dc5ff}.hero p{color:var(--muted);line-height:1.6;margin:0 auto;max-width:520px}
+.card{background:linear-gradient(145deg,#122b43,#0d1e31);border:1px solid var(--line);border-radius:22px;padding:22px;margin:14px 0;box-shadow:0 16px 50px #0003}.card h2{font-size:18px;margin:0 0 14px}.steps{display:grid;gap:12px}.step{display:flex;gap:13px;align-items:flex-start;padding:14px;border:1px solid #284761;border-radius:14px;background:#0b1c2d}.num{flex:0 0 30px;height:30px;border-radius:10px;background:#153f5c;color:#8dd8ff;display:grid;place-items:center;font-weight:800}.step strong{display:block;margin:2px 0 5px}.step p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}.btn{display:inline-flex;justify-content:center;align-items:center;text-decoration:none;border:0;border-radius:12px;background:var(--blue);color:#061522;font-weight:800;padding:13px 17px;cursor:pointer}.btn.secondary{background:#173b56;color:#d9f2ff;border:1px solid #2b5b7c}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+label{display:block;font-size:13px;font-weight:700;margin:14px 0 7px}input{width:100%;padding:14px;border-radius:12px;border:1px solid #34516b;background:#071827;color:white;font:inherit;outline:none}input:focus{border-color:var(--blue)}.hint{font-size:12px;color:var(--muted);line-height:1.5;margin-top:8px}.notice{border-left:3px solid #e8b85b;padding:12px 14px;background:#2a2519;color:#f5dfb5;border-radius:8px;font-size:12px;line-height:1.55;margin-top:16px}.status{font-size:13px;color:#9ee6b3;margin-top:12px;min-height:18px}.foot{text-align:center;color:#7f97ad;font-size:11px;line-height:1.6;margin-top:24px}
+@media(max-width:480px){.card{padding:17px}.actions .btn{width:100%}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="top"><div class="logo">✈</div><div><div class="brand">Premium Access</div><div class="tag">Independent community giveaway page</div></div></header>
+  <section class="hero">
+    <span class="pill">COMMUNITY GIVEAWAY</span>
+    <h1>Telegram <span>Premium</span><br>Giveaway</h1>
+    <p>Follow the campaign instructions below to enter. Winners and reward delivery must be confirmed by the organiser; submitting this form does not guarantee a subscription.</p>
+  </section>
+  <section class="card">
+    <h2>How to participate</h2>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><div><strong>Follow the organiser</strong><p>Visit the organiser's official X profile and follow it if you choose to participate.</p><div class="actions"><a class="btn secondary" href="https://x.com/hugg4452" target="_blank" rel="noopener">Open X profile</a></div></div></div>
+      <div class="step"><div class="num">2</div><div><strong>Join the Telegram community</strong><p>Use the community link provided by the organiser. Check pinned posts for campaign rules.</p><div class="actions"><a class="btn secondary" href="https://t.me/CryptoBanglaOfficial1" target="_blank" rel="noopener">Open Telegram</a></div></div></div>
+      <div class="step"><div class="num">3</div><div><strong>Submit your public post link</strong><p>Paste the URL of your campaign post below. Do not submit passwords, login codes, or private account details.</p></div></div>
+    </div>
+  </section>
+  <section class="card">
+    <h2>Submit your entry</h2>
+    <form id="entryForm">
+      <label for="post">Public X post URL</label>
+      <input id="post" type="url" placeholder="https://x.com/username/status/..." required>
+      <label for="telegram">Telegram username (optional)</label>
+      <input id="telegram" type="text" placeholder="@yourusername">
+      <button class="btn" style="width:100%;margin-top:18px" type="submit">Save entry on this device</button>
+      <div class="hint">Demo form: your entry is saved only in this browser. It is not sent to the organiser or any server.</div>
+      <div class="status" id="status" role="status"></div>
+    </form>
+  </section>
+  <div class="notice"><strong>Safety notice:</strong> This is an independent community page and is not affiliated with, endorsed by, or operated by Telegram. Telegram Premium is an official paid service. Never enter your Telegram password, SMS/Telegram login code, 2-step verification password, or recovery email here. Be cautious of anyone promising guaranteed free Premium.</div>
+  <footer class="foot">© 2026 Community Giveaway · Independent page, not an official Telegram website.</footer>
+</main>
+<script>
+document.getElementById('entryForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  const url=document.getElementById('post').value.trim();
+  if(!/^https:\/\/(www\.)?x\.com\/[^/]+\/status\/\d+/i.test(url)){
+    document.getElementById('status').textContent='Please enter a valid public X post URL.';
+    return;
+  }
+  const entry={postUrl:url,telegramUsername:document.getElementById('telegram').value.trim(),savedAt:new Date().toISOString()};
+  const entries=JSON.parse(localStorage.getItem('communityGiveawayEntries')||'[]');
+  entries.push(entry); localStorage.setItem('communityGiveawayEntries',JSON.stringify(entries));
+  document.getElementById('status').textContent='Entry saved in this browser only. It has not been sent to the organiser.';
+  this.reset();
+});
+</script>
+</body>
+</html>
